@@ -4,20 +4,18 @@ let handler = async(m, { isOwner, isAdmin, conn, text, participants, args, comma
   throw false
   }
   let pesan = args.join` `
-  let oi = `𝑷𝒂𝒓𝒂 𝒂𝒅𝒒𝒖𝒊𝒓𝒊𝒓 𝒖𝒏 𝒃𝒐𝒕 👇🏻
-
-https://chat.whatsapp.com/JDAnJUmtUR3Cq14C8VvtbZ
-  ${pesan}`
-  let teks = `🍒 𝐂𝐇𝐄𝐑𝐑𝐘 𝐁𝐎𝐓 🍒*
-   ${oi}\n\n🍒𝑬𝒕𝒊𝒒𝒖𝒆𝒕𝒂 𝑮𝒆𝒏𝒆𝒓𝒂𝒍 🍒*\n`
+  let oi = `🛍️ 𝗔𝗱𝗾𝘂𝗶𝗲𝗿𝗲 𝗲𝗹 𝗯𝗼𝘁 𝗰𝗼𝗻 ⨾
+ ↳ wa.me/+51944026510 ${pesan}`
+  let teks = `🩵⋆ 𝗘𝗧𝗜𝗤𝗨𝗘𝗧𝗔 𝗚𝗘𝗡𝗘𝗥𝗔𝗟 ⋆🩵
+${oi}\n\n ☁️⋆ 𝗜𝗡𝗧𝗘𝗚𝗥𝗔𝗡𝗧𝗘𝗦 ⨾\n`
   for (let mem of participants) {
-  teks += `┏・🍒 @${mem.id.split('@')[0]}\n`}
-  teks += `┗・𝗬𝗔𝗥𝗜𝗧𝗭𝗔 - 𝗩𝗘𝗡𝗧𝗔𝗦`
+  teks += `↳ @${mem.id.split('@')[0]}\n`}
+  teks += `➽ 𝗠𝗨𝗦𝗔 𝗕𝗢𝗧`
   conn.sendMessage(m.chat, { text: teks, mentions: participants.map(a => a.id) }, )
   }
   handler.help = ['tagall <mesaje>','invocar <mesaje>']
   handler.tags = ['group']
-  handler.command = /^(tagall|invocar|invocacion|todos|invocación|aviso|despierten)$/i
+  handler.command = /^(tagall|invocar|invocacion|todos|invocación|aviso|despierten|sia)$/i
   handler.admin = true
   handler.group = true
   export default handler
