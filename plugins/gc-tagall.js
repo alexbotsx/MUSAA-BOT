@@ -6,7 +6,7 @@ let handler = async(m, { isOwner, isAdmin, conn, text, participants, args, comma
   let pesan = args.join` `
   let oi = `𝑷𝒂𝒓𝒂 𝒂𝒅𝒒𝒖𝒊𝒓𝒊𝒓 𝒖𝒏 𝒃𝒐𝒕 👇🏻
 
-https://chat.whatsapp.com/LRIEl3bvpyDJAY1PQD9mQ6
+https://chat.whatsapp.com/JDAnJUmtUR3Cq14C8VvtbZ
   ${pesan}`
   let teks = `🍒 𝐂𝐇𝐄𝐑𝐑𝐘 𝐁𝐎𝐓 🍒*
    ${oi}\n\n🍒𝑬𝒕𝒊𝒒𝒖𝒆𝒕𝒂 𝑮𝒆𝒏𝒆𝒓𝒂𝒍 🍒*\n`

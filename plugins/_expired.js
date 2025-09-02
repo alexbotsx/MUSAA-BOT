@@ -8,10 +8,10 @@ export async function all(m) {
         await this.reply(m.chat, `*📖 Tiempo de Uso Expirado*
 
 *El tiempo del bot ah finalizado. Para renovarlo y seguir disfrutando de sus funciones, contacta con mi creador:*
-Wa.me/51968914403
+Wa.me/51944026510
 
 *O también puedes unirte al grupo oficial donde podrás disfrutar del bot sin límites.*
-https://chat.whatsapp.com/LRIEl3bvpyDJAY1PQD9mQ6`)
+https://chat.whatsapp.com/JDAnJUmtUR3Cq14C8VvtbZ`)
         await this.groupLeave(m.chat)
         chats.expired = null
     }

@@ -7,7 +7,7 @@ const handler = async (m, { conn, usedPrefix, text }) => {
 
   try {
     await m.react('👑'); // Reacción al mensaje
-    const imageUrl = 'https://files.catbox.moe/dg5c3p.jpeg'; // URL de la imagen
+    const imageUrl = 'https://files.catbox.moe/cgcn5a.jpeg'; // URL de la imagen
     const taguser = '@' + m.sender.split('@s.whatsapp.net')[0]; // Usuario que ejecuta el comando
 
     const str = `
@@ -15,7 +15,7 @@ const handler = async (m, { conn, usedPrefix, text }) => {
 ────────────────────────────
 *🌴 Nombre:* CHERRYBOT
 *☕ Creador:* CHERRYBOT
-*📞 Número Creador:* +51968914403
+*📞 Número Creador:* +51944026510
 \`Lista de Comandos\`
 ╰➤ ׁ${xowner} ${usedPrefix}update
 ╰➤ ׁ${xowner} ${usedPrefix}leavegc

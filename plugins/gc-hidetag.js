@@ -1,4 +1,4 @@
-//Código desarollado por Semi, https://wa.me/51968914403)
+//Código desarollado por Semi, https://wa.me/51944026510)
 let handler = async (m, { conn, text, participants }) => {
   const mime = m.mtype
   const type = /imageMessage|videoMessage|conversation|extendedTextMessage/.test(mime)

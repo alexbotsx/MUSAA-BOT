@@ -4,7 +4,7 @@ const handler = async (m, { conn, usedPrefix, text }) => {
 
   try {
     await m.react('🌴');
-    const imageUrl = 'https://files.catbox.moe/dg5c3p.jpeg'; // Cambié la URL al enlace de la imagen
+    const imageUrl = 'https://files.catbox.moe/cgcn5a.jpeg'; // Cambié la URL al enlace de la imagen
     const taguser = '@' + m.sender.split('@s.whatsapp.net')[0];
 
     const str = `

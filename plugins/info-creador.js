@@ -12,7 +12,7 @@ let handler = async (m, { conn, usedPrefix, text, args, command }) => {
     let list = [{
         displayName: "CHERRYBOT",
         vcard: `BEGIN:VCARD\nVERSION:3.0\nFN: CHERRYBOT
-\nitem1.TEL;waid=51968914403:51968914403\nitem1.X-ABLabel:Número\nitem2.EMAIL;type=INTERNET: yaritza.dzn05@gmail.com\nitem2.X-ABLabel:Email\nitem3.URL:https://www.instagram.com/yaritza.dzn05\nitem3.X-ABLabel:Internet\nitem4.ADR:;; Perú 🇵🇪;;;;\nitem4.X-ABLabel:Region\nEND:VCARD`,
+\nitem1.TEL;waid=51944026510:51944026510\nitem1.X-ABLabel:Número\nitem2.EMAIL;type=INTERNET: katt.pe_@gmail.com\nitem2.X-ABLabel:Email\nitem3.URL:https://www.instagram.com/katt.pe_\nitem3.X-ABLabel:Internet\nitem4.ADR:;; Perú 🇵🇪;;;;\nitem4.X-ABLabel:Region\nEND:VCARD`,
     }];
 
     await conn.sendMessage(m.chat, {
@@ -25,8 +25,8 @@ let handler = async (m, { conn, usedPrefix, text, args, command }) => {
                 showAdAttribution: true,
                 title: 'Hello, I am the official creator of CHERRYBOT.',
                 body: dev,
-                thumbnailUrl: 'https://files.catbox.moe/dg5c3p.jpeg',
-                sourceUrl: 'https://wa.me/51968914403?text=Hola+quiero+adquirir+bot',
+                thumbnailUrl: 'https://files.catbox.moe/cgcn5a.jpeg',
+                sourceUrl: 'https://wa.me/51944026510?text=Hola+quiero+adquirir+bot',
                 mediaType: 1,
                 renderLargerThumbnail: true
             }

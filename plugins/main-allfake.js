@@ -33,9 +33,9 @@ handler.all = async function (m) {
   //let pp = await conn.profilePictureUrl(who, 'image').catch(_ => 'https://telegra.ph/file/327f6ad853cb4f405aa80.jpg')
 
   //CREADOR Y OTROS
-  global.creador = 'Wa.me/51968914403'
+  global.creador = 'Wa.me/51944026510'
   global.botreal = `${(conn.user.jid == global.conn.user.jid ? '*Bot:* Oficial' : `*SubBot de: ${conn.user.jid.split('@')[0]}*`)}`
-  global.asistencia = 'Wa.me/51968914403'
+  global.asistencia = 'Wa.me/51944026510'
 
   //REACCIONES 
   global.rwait = '🕒'
@@ -57,9 +57,9 @@ handler.all = async function (m) {
   global.mistake = '*✖️ Error en el comando*\n*Por favor, intenta nuevamente más tarde. Si esto persiste envia:*\n> #report El comando (comando) no funciona.';
 
   //ENLACES
-  var group = 'https://chat.whatsapp.com/LRIEl3bvpyDJAY1PQD9mQ6'
+  var group = 'https://chat.whatsapp.com/JDAnJUmtUR3Cq14C8VvtbZ'
   var web = 'https://shadow-bot.vercel.app/'
-  let instagram = 'https://www.instagram.com/yaritza.dzn05'
+  let instagram = 'https://www.instagram.com/katt.pe_'
 
   global.redes = [group, web, instagram].getRandom()
 
@@ -133,21 +133,21 @@ handler.all = async function (m) {
   global.channelRD = await getRandomChannel()
 
   global.icono = [
-    "https://files.catbox.moe/dg5c3p.jpeg",
-    "https://files.catbox.moe/dg5c3p.jpeg",
-    "https://files.catbox.moe/dg5c3p.jpeg",
-    "https://files.catbox.moe/dg5c3p.jpeg",
-    "https://files.catbox.moe/dg5c3p.jpeg",
-    "https://files.catbox.moe/dg5c3p.jpeg",
-    "https://files.catbox.moe/dg5c3p.jpeg",
-    "https://files.catbox.moe/dg5c3p.jpeg",
-    "https://files.catbox.moe/dg5c3p.jpeg",
-    "https://files.catbox.moe/dg5c3p.jpeg",
-    "https://files.catbox.moe/dg5c3p.jpeg",
-    "https://files.catbox.moe/dg5c3p.jpeg",
-    "https://files.catbox.moe/dg5c3p.jpeg",
-    "https://files.catbox.moe/dg5c3p.jpeg",
-    "https://files.catbox.moe/dg5c3p.jpeg",
+    "https://files.catbox.moe/cgcn5a.jpeg",
+    "https://files.catbox.moe/cgcn5a.jpeg",
+    "https://files.catbox.moe/cgcn5a.jpeg",
+    "https://files.catbox.moe/cgcn5a.jpeg",
+    "https://files.catbox.moe/cgcn5a.jpeg",
+    "https://files.catbox.moe/cgcn5a.jpeg",
+    "https://files.catbox.moe/cgcn5a.jpeg",
+    "https://files.catbox.moe/cgcn5a.jpeg",
+    "https://files.catbox.moe/cgcn5a.jpeg",
+    "https://files.catbox.moe/cgcn5a.jpeg",
+    "https://files.catbox.moe/cgcn5a.jpeg",
+    "https://files.catbox.moe/cgcn5a.jpeg",
+    "https://files.catbox.moe/cgcn5a.jpeg",
+    "https://files.catbox.moe/cgcn5a.jpeg",
+    "https://files.catbox.moe/cgcn5a.jpeg",
   ].getRandom()
 
   global.urls = [

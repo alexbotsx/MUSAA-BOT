@@ -1,7 +1,7 @@
 //Adaptado & Mejorado por Criss Escobar 
 
 let handler = async (m, { conn, text }) => {
-    const suittag = '51968914403';
+    const suittag = '51944026510';
     const user = m.pushName || 'Usuario';
 
     if (!text) {

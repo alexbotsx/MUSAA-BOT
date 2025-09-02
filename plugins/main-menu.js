@@ -21,7 +21,7 @@ let handler = async (m, { conn, usedPrefix, text, command }) => {
         let rtotalreg = Object.values(global.db.data.users).filter(user => user.registered == true).length
         await m.react('🌹')
 
-        const imageUrl = 'https://files.catbox.moe/dg5c3p.jpeg';
+        const imageUrl = 'https://files.catbox.moe/cgcn5a.jpeg';
         let menu = `
 🌐 *\`Menú Principal\`*
 ────────────────────────────
