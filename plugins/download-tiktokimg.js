@@ -6,8 +6,8 @@ let handler = async (m, { conn, text: tiktok, args, command, usedPrefix }) => {
     if (imagesSent) return
     imagesSent = true
     try {
-        let CHERRYBOT = await ttimg(tiktok)
-        let result = CHERRYBOT?.data
+        let MUSABOT = await ttimg(tiktok)
+        let result = MUSABOT?.data
         for (let d of result) {
             await conn.sendMessage(m.chat, { image: { url: d } }, { quoted: m })
         }

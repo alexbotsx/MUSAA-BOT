@@ -14,7 +14,7 @@ global.botNumber = '' //Ejemplo: 51944026510
 //─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─
 
 global.owner = [
-  ['51944026510', 'CHERRYBOT', true]
+  ['51944026510', 'MUSABOT', true]
 ];
 
 //─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─
@@ -25,17 +25,17 @@ global.prems = []
 
 //─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─
 
-global.namebot = 'CHERRYBOT'
-global.packname = 'CHERRYBOT'
-global.botname = 'CHERRYBOT'
-global.wm = 'CHERRYBOT'
-global.author = 'CHERRYBOT'
-global.dev = 'CHERRYBOT'
-global.club = 'CHERRYBOT'
-global.textbot = 'CHERRYBOT'
-global.etiqueta = 'CHERRYBOT'
+global.namebot = 'MUSABOT'
+global.packname = 'MUSABOT'
+global.botname = 'MUSABOT'
+global.wm = 'MUSABOT'
+global.author = 'MUSABOT'
+global.dev = 'MUSABOT'
+global.club = 'MUSABOT'
+global.textbot = 'MUSABOT'
+global.etiqueta = 'MUSABOT'
 global.jadi = 'JadiBots'
-global.sessions = 'CHERRYBOT'
+global.sessions = 'MUSABOT'
 
 //─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─
 
@@ -65,7 +65,7 @@ global.xreg = '🪴'
 
 //─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─
 
-global.github = 'https://github.com/KillzN/CHERRYBOT'
+global.github = 'https://github.com/KillzN/MUSABOT'
 global.grupo = 'https://chat.whatsapp.com/JDAnJUmtUR3Cq14C8VvtbZ'
 global.comu = 'https://chat.whatsapp.com/JDAnJUmtUR3Cq14C8VvtbZ'
 global.channel = 'https://www.whatsapp.com/channel/987898789778asd'
@@ -74,7 +74,7 @@ global.ig = 'https://www.instagram.com/katt.pe_'
 //─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─
 
 global.catalogo = fs.readFileSync('./src/catalogo.jpg');
-global.estilo = { key: { fromMe: false, participant: `0@s.whatsapp.net`, ...(false ? { remoteJid: "51944026510-120363046971143826@g.us" } : {}) }, message: { orderMessage: { itemCount: -999999, status: 1, surface: 1, message: 'CHERRYBOT', orderTitle: 'Bang', thumbnail: catalogo, sellerJid: '0@s.whatsapp.net' } } }
+global.estilo = { key: { fromMe: false, participant: `0@s.whatsapp.net`, ...(false ? { remoteJid: "51944026510-120363046971143826@g.us" } : {}) }, message: { orderMessage: { itemCount: -999999, status: 1, surface: 1, message: 'MUSABOT', orderTitle: 'Bang', thumbnail: catalogo, sellerJid: '0@s.whatsapp.net' } } }
 global.multiplier = 70
 
 //─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─⭒─ׄ─ׅ─ׄ─

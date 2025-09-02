@@ -121,7 +121,7 @@ handler.all = async function (m) {
   var more = String.fromCharCode(8206)
   global.readMore = more.repeat(850)
 
-  global.packN = `@CHERRYBOT\n\n☁ 𝖲𝖾𝗇𝖽𝗂𝗇𝗀 𝖻𝗒 𝖡𝗈𝗍:\n↳ @${usnamebot}\n🌺 𝖴𝗌𝗎𝖺𝗋𝗂𝗈:`;
+  global.packN = `@MUSABOT\n\n☁ 𝖲𝖾𝗇𝖽𝗂𝗇𝗀 𝖻𝗒 𝖡𝗈𝗍:\n↳ @${usnamebot}\n🌺 𝖴𝗌𝗎𝖺𝗋𝗂𝗈:`;
   global.authN = `\n↳ @${usname}`;
 
   //FAKES
@@ -129,7 +129,7 @@ handler.all = async function (m) {
 
   global.idchannel = '122315454515465454@newsletter'
   global.canalIdM = ["122315454515465454@newsletter", "122315454515465454@newsletter", "122315454515465454@newsletter"]
-  global.canalNombreM = ["@CHERRYBOT", "@CHERRYBOT", "@CHERRYBOT"]
+  global.canalNombreM = ["@MUSABOT", "@MUSABOT", "@MUSABOT"]
   global.channelRD = await getRandomChannel()
 
   global.icono = [

@@ -13,8 +13,8 @@ const handler = async (m, { conn, usedPrefix, text }) => {
     const str = `
 🌐 *\`Menú Owner\`*
 ────────────────────────────
-*🌴 Nombre:* CHERRYBOT
-*☕ Creador:* CHERRYBOT
+*🌴 Nombre:* MUSABOT
+*☕ Creador:* MUSABOT
 *📞 Número Creador:* +51944026510
 \`Lista de Comandos\`
 ╰➤ ׁ${xowner} ${usedPrefix}update

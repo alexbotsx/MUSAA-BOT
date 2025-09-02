@@ -21,7 +21,7 @@ let handler = async (m, { conn, text }) => {
 
         let results = await Promise.all(response.meta.map(async result => ({
             body: proto.Message.InteractiveMessage.Body.fromObject({ text: null }),
-            footer: proto.Message.InteractiveMessage.Footer.fromObject({ text: '@CHERRYBOT' }),
+            footer: proto.Message.InteractiveMessage.Footer.fromObject({ text: '@MUSABOT' }),
             header: proto.Message.InteractiveMessage.Header.fromObject({
                 title: result.title || "Sin título",
                 hasMediaAttachment: true,

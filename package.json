@@ -1,5 +1,5 @@
 {
-    "name": "CHERRYBOT",
+    "name": "MUSABOT",
     "version": "3.0.0",
     "description": "WhatsApp Bot Multi Device",
     "main": "main.js",
@@ -18,16 +18,16 @@
         "eslint": "eslint .",
         "eslintfix": "eslint --fix ."
     },
-    "homepage": "https://github.com/KillzN/CHERRYBOT",
+    "homepage": "https://github.com/KillzN/MUSABOT",
     "author": {
-        "name": "CHERRYBOT"
+        "name": "MUSABOT"
     },
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/KillzN/CHERRYBOT"
+        "url": "git+https://github.com/KillzN/MUSABOT"
     },
     "bugs": {
-        "url": "https://github.com/KillzN/CHERRYBOT/issues"
+        "url": "https://github.com/KillzN/MUSABOT/issues"
     },
     "license": "GPL-3.0-or-later",
     "dependencies": {
